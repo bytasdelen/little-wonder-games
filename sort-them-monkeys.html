@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sort Them Monkeys, a cozy first-person toy-market organizing game by Little Wonder Games.">
+  <title>Sort Them Monkeys — Little Wonder Games</title>
+  <link rel="icon" href="monkeys-icon.png" type="image/png">
+  <style>
+    :root { color-scheme: light; --ink: #153f43; --cream: #fff8eb; --accent: #e5eee5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--cream); font: 18px/1.6 system-ui, sans-serif; }
+    header, main, footer { max-width: 1140px; margin: auto; padding: clamp(20px, 4vw, 36px); }
+    header, footer, nav, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+    header, footer { justify-content: space-between; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid #a34628; outline-offset: 4px; }
+    h1 { margin: 0; font-size: clamp(44px, 8vw, 88px); line-height: 1; letter-spacing: -.06em; }
+    h2 { margin: 0; font-size: 1.25rem; }
+    .intro { max-width: 760px; margin-bottom: 28px; }
+    .lead { font-size: clamp(20px, 3vw, 24px); }
+    .button { padding: 10px 20px; border-radius: 30px; background: var(--ink); color: white; text-decoration: none; font-weight: 700; }
+    .cover { display: block; width: 100%; height: auto; border-radius: 24px; background: var(--accent); }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 24px; padding-top: 36px; }
+    footer { font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html"><strong>Little Wonder Games</strong></a>
+    <nav aria-label="Game navigation">
+      <a href="sort-them-monkeys-privacy.html">Privacy policy</a>
+      <a href="mailto:littlewondergames@hotmail.com">Game support</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="game-title">
+      <h1 id="game-title">Sort Them Monkeys</h1>
+      <p class="lead">Sort 4,608 plush monkeys in a cozy first-person toy market. Dig through piles, match each toy to its shelf, unlock handy tools, and bring six shops back to life at your own pace.</p>
+      <div class="actions">
+        <a class="button" href="https://store.steampowered.com/app/5657000/Sort_Them_Monkeys/">View on Steam</a>
+        <span>Single-player · Windows</span>
+      </div>
+    </section>
+    <img class="cover" src="monkeys-cover.jpg" width="2560" height="1440" alt="Sort Them Monkeys artwork with plush monkeys in a toy market">
+    <section class="features" aria-label="Game features">
+      <article><h2>Match every plush</h2><p>Find the monkeys in each family and return them to their labeled shelves.</p></article>
+      <article><h2>Find your rhythm</h2><p>Unlock tools that make it easier to carry toys, spot matches, and organize the aisles.</p></article>
+      <article><h2>Restore the market</h2><p>Make progress across six shops, one shelf at a time.</p></article>
+    </section>
+  </main>
+  <footer><span>© 2026 Little Wonder Games</span><a href="sort-them-monkeys-privacy.html">Sort Them Monkeys Privacy Policy</a></footer>
+</body>
+</html>
